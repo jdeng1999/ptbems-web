@@ -1,250 +1,177 @@
-<p align="center">
-  <img width="320" src="https://wpimg.wallstcn.com/ecc53a42-d79b-42e2-8852-5126b810a4c8.svg">
-</p>
+# ptbems-web
 
-<p align="center">
-  <a href="https://github.com/vuejs/vue">
-    <img src="https://img.shields.io/badge/vue-2.6.10-brightgreen.svg" alt="vue">
-  </a>
-  <a href="https://github.com/ElemeFE/element">
-    <img src="https://img.shields.io/badge/element--ui-2.7.0-brightgreen.svg" alt="element-ui">
-  </a>
-  <a href="https://travis-ci.org/PanJiaChen/vue-element-admin" rel="nofollow">
-    <img src="https://travis-ci.org/PanJiaChen/vue-element-admin.svg?branch=master" alt="Build Status">
-  </a>
-  <a href="https://github.com/PanJiaChen/vue-element-admin/blob/master/LICENSE">
-    <img src="https://img.shields.io/github/license/mashape/apistatus.svg" alt="license">
-  </a>
-  <a href="https://github.com/PanJiaChen/vue-element-admin/releases">
-    <img src="https://img.shields.io/github/release/PanJiaChen/vue-element-admin.svg" alt="GitHub release">
-  </a>
-  <a href="https://gitter.im/vue-element-admin/discuss">
-    <img src="https://badges.gitter.im/Join%20Chat.svg" alt="gitter">
-  </a>
-  <a href="https://panjiachen.github.io/vue-element-admin-site/donate">
-    <img src="https://img.shields.io/badge/%24-donate-ff69b4.svg" alt="donate">
-  </a>
-</p>
+实践教学基地设备管理系统的 Web 前端，基于 [vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) 模板改造，对接后端项目 [ptbems-api](https://github.com/jdeng1999/ptbems-api)（默认 `http://localhost:8081`）。
 
-English | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md) | [Spanish](./README.es.md)
+界面面向实践教学基地的管理员和普通用户，主要完成设备台账维护、设备借用与审批、用户管理、操作日志查询、个人资料维护等工作。
 
-<p align="center">
-  <b>SPONSORED BY</b>
-</p>
-<table align="center" cellspacing="0" cellpadding="0">
-  <tbody>
-    <tr>
-      <td align="center" valign="middle" width="250">
-        <a href="https://www.duohui.cn/?utm_source=vue-element-admin&utm_medium=web&utm_campaign=vue-element-admin_github" title="多会" target="_blank">
-          <img height="60px" src="https://qiniu.cdn.duohui.co/brand/duohui.png" title="多会 - 活动服务销售平台">
-          <p>活动服务销售平台</p>
-        </a>
-      </td>
-      <td align="center" valign="middle" width="250">
-        <a href="https://youke.co/?utm_source=vue-element-admin&utm_medium=web&utm_campaign=vue-element-admin_github" title="有客" target="_blank">
-          <img height="60px" src="https://qiniu.cdn.duohui.co/brand/youke.png" title="有客 - 客户消息直达工作群">
-          <p>客户消息直达工作群</p>
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
+## 技术栈
 
-## Introduction
+| 类别 | 技术 |
+| --- | --- |
+| 核心框架 | Vue 2.6.10、Vue Router 3.0.2、Vuex 3.x |
+| UI 组件 | Element UI 2.13.2 |
+| 网络请求 | Axios 0.18.1 |
+| 图表 | ECharts 5.x |
+| 构建工具 | Vue CLI 4.4.4、Webpack 4 |
+| 样式 | Sass 1.26.2 |
+| 其他 | js-cookie、nprogress、screenfull、sortablejs、vuedraggable、xlsx、file-saver、jszip、tui-editor |
+| 运行环境 | Node.js（当前使用 24.16.0 验证）、npm 12.x |
 
-[vue-element-admin](https://panjiachen.github.io/vue-element-admin) is a production-ready front-end solution for admin interfaces. It is based on [vue](https://github.com/vuejs/vue) and uses the UI Toolkit [element-ui](https://github.com/ElemeFE/element).
+## 项目结构
 
-[vue-element-admin](https://panjiachen.github.io/vue-element-admin) is based on the newest development stack of vue and it has a built-in i18n solution, typical templates for enterprise applications, and lots of awesome features. It helps you build large and complex Single-Page Applications. I believe whatever your needs are, this project will help you.
-
-- [Preview](https://panjiachen.github.io/vue-element-admin)
-
-- [Documentation](https://panjiachen.github.io/vue-element-admin-site/)
-
-- [Gitter](https://gitter.im/vue-element-admin/discuss)
-
-- [Donate](https://panjiachen.github.io/vue-element-admin-site/donate/)
-
-- [Wiki](https://github.com/PanJiaChen/vue-element-admin/wiki)
-
-- [Gitee](https://panjiachen.gitee.io/vue-element-admin/) 国内用户可访问该地址在线预览
-
-- Base template recommends using: [vue-admin-template](https://github.com/PanJiaChen/vue-admin-template)
-- Desktop: [electron-vue-admin](https://github.com/PanJiaChen/electron-vue-admin)
-- Typescript: [vue-typescript-admin-template](https://github.com/Armour/vue-typescript-admin-template) (Credits: [@Armour](https://github.com/Armour))
-- [awesome-project](https://github.com/PanJiaChen/vue-element-admin/issues/2312)
-
-**After the `v4.1.0+` version, the default master branch will not support i18n. Please use [i18n Branch](https://github.com/PanJiaChen/vue-element-admin/tree/i18n), it will keep up with the master update**
-
-**The current version is `v4.0+` build on `vue-cli`. If you find a problem, please put [issue](https://github.com/PanJiaChen/vue-element-admin/issues/new). If you want to use the old version , you can switch branch to [tag/3.11.0](https://github.com/PanJiaChen/vue-element-admin/tree/tag/3.11.0), it does not rely on `vue-cli`**
-
-**This project does not support low version browsers (e.g. IE). Please add polyfill by yourself.**
-
-## Preparation
-
-You need to install [node](https://nodejs.org/) and [git](https://git-scm.com/) locally. The project is based on [ES2015+](https://es6.ruanyifeng.com/), [vue](https://cn.vuejs.org/index.html), [vuex](https://vuex.vuejs.org/zh-cn/), [vue-router](https://router.vuejs.org/zh-cn/), [vue-cli](https://github.com/vuejs/vue-cli) , [axios](https://github.com/axios/axios) and [element-ui](https://github.com/ElemeFE/element), all request data is simulated using [Mock.js](https://github.com/nuysoft/Mock).
-Understanding and learning this knowledge in advance will greatly help the use of this project.
-
-[![Edit on CodeSandbox](https://codesandbox.io/static/img/play-codesandbox.svg)](https://codesandbox.io/s/github/PanJiaChen/vue-element-admin/tree/CodeSandbox)
-
-<p align="center">
-  <img width="900" src="https://wpimg.wallstcn.com/a5894c1b-f6af-456e-82df-1151da0839bf.png">
-</p>
-
-## Sponsors
-
-Become a sponsor and get your logo on our README on GitHub with a link to your site. [[Become a sponsor]](https://www.patreon.com/panjiachen)
-
-### Akveo
-<a href="https://store.akveo.com/products/vue-java-admin-dashboard-spring?utm_campaign=akveo_store-Vue-Vue_demo%2Fgithub&utm_source=vue_admin&utm_medium=referral&utm_content=github_banner"><img width="500px" src="https://raw.githubusercontent.com/PanJiaChen/vue-element-admin-site/master/docs/.vuepress/public/images/vue-java-banner.png" /></a><p>Get Java backend for Vue admin with 20% discount for 39$ use coupon code SWB0RAZPZR1M
-</p>
-
-### Flatlogic
-
-<a href="https://flatlogic.com/admin-dashboards?from=vue-element-admin"><img width="150px" src="https://wpimg.wallstcn.com/9c0b719b-5551-4c1e-b776-63994632d94a.png" /></a><p>Admin Dashboard Templates made with Vue, React and Angular.</p>
-
-## Features
-
-```
-- Login / Logout
-
-- Permission Authentication
-  - Page permission
-  - Directive permission
-  - Permission configuration page
-  - Two-step login
-
-- Multi-environment build
-  - Develop (dev)
-  - sit
-  - Stage Test (stage)
-  - Production (prod)
-
-- Global Features
-  - I18n
-  - Multiple dynamic themes
-  - Dynamic sidebar (supports multi-level routing)
-  - Dynamic breadcrumb
-  - Tags-view (Tab page Support right-click operation)
-  - Svg Sprite
-  - Mock data
-  - Screenfull
-  - Responsive Sidebar
-
-- Editor
-  - Rich Text Editor
-  - Markdown Editor
-  - JSON Editor
-
-- Excel
-  - Export Excel
-  - Upload Excel
-  - Visualization Excel
-  - Export zip
-
-- Table
-  - Dynamic Table
-  - Drag And Drop Table
-  - Inline Edit Table
-
-- Error Page
-  - 401
-  - 404
-
-- Components
-  - Avatar Upload
-  - Back To Top
-  - Drag Dialog
-  - Drag Select
-  - Drag Kanban
-  - Drag List
-  - SplitPane
-  - Dropzone
-  - Sticky
-  - CountTo
-
-- Advanced Example
-- Error Log
-- Dashboard
-- Guide Page
-- ECharts
-- Clipboard
-- Markdown to html
+```text
+ptbems-web/
+├─ src/
+│  ├─ api/                 后端接口封装
+│  │  ├─ user.js           登录、用户、角色分配、修改密码
+│  │  ├─ equipment.js      设备、借用申请、审批、归还、入库、维修、报废
+│  │  ├─ table.js          用户/设备/日志分页、实践室、角色、分类字典
+│  │  ├─ performance.js    借用统计、使用方向评分、计分策略
+│  │  ├─ role.js           角色与菜单相关接口
+│  │  └─ qiniu.js          七牛云上传凭证
+│  ├─ assets/              图片、Logo、头像等静态资源
+│  ├─ components/          通用组件（PanThumb、分页、上传、图表等）
+│  ├─ layout/              整体布局：侧边栏、导航栏、标签页
+│  ├─ router/              路由定义与动态路由模块
+│  ├─ store/               Vuex：用户、权限、应用状态、标签页
+│  ├─ styles/              全局样式
+│  ├─ utils/               request 封装、token、权限校验等
+│  └─ views/
+│     ├─ login/            登录页
+│     ├─ table/            设备列表、用户列表等业务表格
+│     ├─ operate-log/      操作日志
+│     ├─ profile/          个人资料、修改密码、头像
+│     ├─ permission/       角色与权限相关页面
+│     └─ ...               模板保留的示例页面（图表、Excel、编辑器等）
+├─ mock/                   模板自带的 mock 数据，仅用于示例接口
+├─ public/                 静态入口文件
+├─ build/                  构建相关脚本
+├─ vue.config.js           开发端口、代理、Webpack 配置
+└─ package.json
 ```
 
-## Getting started
+## 核心功能
+
+### 登录与权限路由
+
+- 登录成功后保存 token，后续请求由 `src/utils/request.js` 统一在请求头 `token` 中携带。
+- 登录后调用 `/getUserVOInfo` 获取当前用户信息和角色。
+- `src/store/modules/permission.js` 根据角色过滤异步路由；`SUPERADMIN` 可访问全部业务路由，`ADMIN`、`VISITOR` 按路由 `meta.roles` 展示。
+- 统一处理业务响应码，非 `20000` 时给出错误提示；登录失效会清理 token 并回到登录页。
+
+### 设备台账
+
+对应页面：`src/views/table/equ-table.vue`
+
+- 按设备分类、实践室、设备状态、关键字等条件查询设备。
+- 新增、编辑、删除设备，查看设备详情和负责人。
+- 维护设备编号、名称、分类、型号、品牌、价格、数量、入库时间、状态、备注等信息。
+- 支持设备列表导出。
+
+### 借用、审批与归还
+
+- 普通用户提交设备借用申请：借用数量、使用方向、使用时间、借用天数、备注。
+- 管理员查看待审批申请，执行通过、拒绝、重新申请、取消等操作。
+- 支持开始使用、归还设备。
+- 管理员对归还设备执行全部/部分入库、维修、报废，并查看已归还、已入库、维修中、已报废记录。
+- 借用流程与后端 `equApproval` 系列接口对应。
+
+### 用户管理
+
+对应页面：`src/views/table/member-table.vue`
+
+- 按关键字、角色、实践室等条件查询用户。
+- 新增、编辑、删除用户，分配角色和所属实践室。
+- 支持用户列表导出、头像展示和头像上传。
+
+### 操作日志
+
+对应页面：`src/views/operate-log/index.vue`
+
+- 分页查询系统操作日志。
+- 展示操作人、操作对象、操作内容和操作时间。
+
+### 个人中心
+
+对应页面：`src/views/profile/index.vue`
+
+- 查看和修改个人资料。
+- 修改登录密码。
+- 上传/更换头像。
+- 页面包含活动、时间线、账户、修改密码等标签页。
+
+### 借用统计与计分策略
+
+- `src/api/performance.js` 对接后端借用总次数、借用总数量、使用方向评分、计分策略查询与保存接口。
+- 对应界面位于 `src/views/components-demo/count-to.vue`，可查看和配置设备绩效计分规则。
+
+### 模板示例页面
+
+项目保留了 vue-element-admin 的图表、Excel 导入导出、富文本、Markdown、PDF、拖拽表格等示例页面，便于参考组件用法，不属于设备管理核心业务。
+
+## 运行说明
+
+### 环境要求
+
+- Node.js（项目原始要求 `>= 8.9`，当前在 Node 24.16.0 下验证通过）
+- 后端 `ptbems-api` 已启动，默认地址 `http://localhost:8081`
+- 后端依赖的 MySQL、Redis 已正常运行
+
+### 安装依赖
+
+项目包含 `tui-editor` 的 Git 依赖，新版 npm 需要显式允许拉取：
 
 ```bash
-# clone the project
-git clone https://github.com/PanJiaChen/vue-element-admin.git
+npm install --legacy-peer-deps --allow-git=all
+```
 
-# enter the project directory
-cd vue-element-admin
+### 启动开发环境
 
-# install dependency
-npm install
-
-# develop
+```bash
+# Windows PowerShell
+$env:NODE_OPTIONS='--openssl-legacy-provider'
 npm run dev
 ```
 
-This will automatically open http://localhost:9527
+`NODE_OPTIONS=--openssl-legacy-provider` 用于兼容 Vue CLI 4 / Webpack 4 在较新 Node.js 下的 OpenSSL 限制。
 
-## Build
+启动后访问：`http://localhost:9527`
+
+### 构建生产包
 
 ```bash
-# build for test environment
-npm run build:stage
-
-# build for production environment
 npm run build:prod
 ```
 
-## Advanced
+构建产物输出到 `dist/`。
+
+### 接口地址说明
+
+- 业务接口地址直接写在 `src/api/` 下的各个文件中，默认均为 `http://localhost:8081`。
+- 如果后端端口或地址变化，需要同步修改 `src/api/user.js`、`equipment.js`、`table.js`、`performance.js`、`role.js`、`qiniu.js` 中的 URL。
+- `.env.development` 中的 `VUE_APP_BASE_API=/dev-api` 主要供模板自带 mock 示例使用；业务请求使用完整 URL，不受该变量影响。
+- `vue.config.js` 中注册了 `mock/mock-server.js`，仅拦截模板示例的 `/dev-api` 请求，不会代理真实业务接口。
+
+### 测试账号
+
+使用后端数据库脚本中的演示账号，密码均为 `654321a`：
+
+| 账号 | 角色 |
+| --- | --- |
+| djosimon | 超级管理员 |
+| tom666 | 实践室管理员 |
+| jerry666 | 普通用户 |
+
+> 登录表单要求密码同时包含字母和数字，长度为 6–18 位，纯数字密码无法通过前端校验。
+
+## 其他命令
 
 ```bash
-# preview the release environment effect
-npm run preview
-
-# preview the release environment effect + static resource analysis
-npm run preview -- --report
-
-# code format check
-npm run lint
-
-# code format check and auto fix
-npm run lint -- --fix
+npm run lint        # ESLint 检查
+npm run test:unit   # 单元测试
 ```
 
-Refer to [Documentation](https://panjiachen.github.io/vue-element-admin-site/guide/essentials/deploy.html) for more information
+## 相关项目
 
-## Changelog
-
-Detailed changes for each release are documented in the [release notes](https://github.com/PanJiaChen/vue-element-admin/releases).
-
-## Online Demo
-
-[Preview](https://panjiachen.github.io/vue-element-admin)
-
-## Donate
-
-If you find this project useful, you can buy author a glass of juice :tropical_drink:
-
-![donate](https://wpimg.wallstcn.com/bd273f0d-83a0-4ef2-92e1-9ac8ed3746b9.png)
-
-[Paypal Me](https://www.paypal.me/panfree23)
-
-[Buy me a coffee](https://www.buymeacoffee.com/Pan)
-
-## Browsers support
-
-Modern browsers and Internet Explorer 10+.
-
-| [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png" alt="IE / Edge" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>IE / Edge | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png" alt="Firefox" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Firefox | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png" alt="Chrome" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Chrome | [<img src="https://raw.githubusercontent.com/alrra/browser-logos/master/src/safari/safari_48x48.png" alt="Safari" width="24px" height="24px" />](https://godban.github.io/browsers-support-badges/)</br>Safari |
-| --------- | --------- | --------- | --------- |
-| IE10, IE11, Edge | last 2 versions | last 2 versions | last 2 versions |
-
-## License
-
-[MIT](https://github.com/PanJiaChen/vue-element-admin/blob/master/LICENSE)
-
-Copyright (c) 2017-present PanJiaChen
+- 后端 API：`ptbems-api`
+- 项目基于 vue-element-admin 4.4.0 模板二次开发
