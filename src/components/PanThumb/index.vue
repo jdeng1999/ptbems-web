@@ -6,17 +6,19 @@
       </div>
     </div>
     <!-- eslint-disable-next-line -->
-    <div :style="{backgroundImage: `url(${image})`}" class="pan-thumb"></div>
+    <div :style="{backgroundImage: `url(${imgSrc})`}" class="pan-thumb"></div>
   </div>
 </template>
 
 <script>
+import defaultAvatar from '@/assets/images/default-avatar.svg'
+
 export default {
   name: 'PanThumb',
   props: {
     image: {
       type: String,
-      required: true
+      default: ''
     },
     zIndex: {
       type: Number,
@@ -29,6 +31,26 @@ export default {
     height: {
       type: String,
       default: '150px'
+    }
+  },
+  data() {
+    return {
+      imgSrc: defaultAvatar
+    }
+  },
+  watch: {
+    image: {
+      immediate: true,
+      handler(val) {
+        if (!val) {
+          this.imgSrc = defaultAvatar
+          return
+        }
+        const img = new Image()
+        img.onload = () => { this.imgSrc = val }
+        img.onerror = () => { this.imgSrc = defaultAvatar }
+        img.src = val
+      }
     }
   }
 }

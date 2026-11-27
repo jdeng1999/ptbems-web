@@ -256,7 +256,7 @@
           <!--              :key="imagecropperKey"-->
           <!--              :width="300"-->
           <!--              :height="300"-->
-          <!--              url="http://localhost:8080/user/upload/avatar"-->
+          <!--              url="http://localhost:8081/user/upload/avatar"-->
           <!--              lang-type="zh"-->
           <!--              @close="close"-->
           <!--              @crop-upload-success="cropSuccess"-->
@@ -1485,7 +1485,7 @@ export default {
       headers: {
         token: localStorage.getItem('user_token')
       },
-      fileApi: 'http://localhost:8080/equ/upload/file',
+      fileApi: 'http://localhost:8081/equ/upload/file',
       imageUrl: '',
       currentRoom: this.$store.getters.room,
       // 默认 详细信息、修改模态框 表单不可见（通过点击按钮方可显示）

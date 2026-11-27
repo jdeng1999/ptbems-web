@@ -10,7 +10,7 @@ export function getRoutes() {
 export function getAllRoutes() {
   return request({
     // TODO 1、后端提供全部的菜单数据
-    url: 'http://localhost:8080/menu/all',
+    url: 'http://localhost:8081/menu/all',
     method: 'get'
   })
 }
@@ -24,7 +24,7 @@ export function getRoles() {
 
 export function getAllRoles() {
   return request({
-    url: 'http://localhost:8080/role/vo/all',
+    url: 'http://localhost:8081/role/vo/all',
     method: 'get'
   })
 }
@@ -34,7 +34,7 @@ export function getAllRoles() {
  */
 export function getOneVORoles(id) {
   return request({
-    url: 'http://localhost:8080/role/vo/' + id,
+    url: 'http://localhost:8081/role/vo/' + id,
     method: 'get'
   })
 }

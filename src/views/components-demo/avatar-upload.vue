@@ -21,7 +21,7 @@
       :key="imagecropperKey"
       :width="300"
       :height="300"
-      url="http://localhost:8080/user/upload/token"
+      url="http://localhost:8081/user/upload/token"
       lang-type="en"
       @close="close"
       @crop-upload-success="cropSuccess"

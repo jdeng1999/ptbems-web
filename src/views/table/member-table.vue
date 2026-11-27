@@ -525,7 +525,7 @@ export default {
       headers: {
         token: localStorage.getItem('user_token')
       },
-      avatarApi: 'http://localhost:8080/user/upload/avatar',
+      avatarApi: 'http://localhost:8081/user/upload/avatar',
       avatarUrl: '',
       // 默认 详细信息、修改模态框 表单不可见（通过点击按钮方可显示）
       dialogDetailFormVisible: false,

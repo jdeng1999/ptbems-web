@@ -362,7 +362,7 @@ export default {
           this.loading = true
           let loginName = this.loginForm.username
           let loginPwd = this.loginForm.password
-          axios.get('http://localhost:8080/login/' + loginName + '/' + loginPwd)
+          axios.get('http://localhost:8081/login/' + loginName + '/' + loginPwd)
             .then((resp) => {
               let isExist = resp.data === 1
               // 存在用户再跳转路由

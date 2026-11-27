@@ -22,7 +22,7 @@
       :key="imagecropperKey"
       :width="300"
       :height="300"
-      url="http://localhost:8080/user/upload/avatar"
+      url="http://localhost:8081/user/upload/avatar"
       lang-type="zh"
       @close="close"
       @crop-upload-success="cropSuccess"

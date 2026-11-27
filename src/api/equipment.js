@@ -2,28 +2,28 @@ import request from '@/utils/request'
 
 export function getEquById(id) {
   return request({
-    url: 'http://localhost:8080/equ/' + id,
+    url: 'http://localhost:8081/equ/' + id,
     method: 'get'
   })
 }
 
 export function getEquVOById(id) {
   return request({
-    url: 'http://localhost:8080/equ/vo/' + id,
+    url: 'http://localhost:8081/equ/vo/' + id,
     method: 'get'
   })
 }
 
 export function deleteEqu(id) {
   return request({
-    url: 'http://localhost:8080/equ/' + id,
+    url: 'http://localhost:8081/equ/' + id,
     method: 'delete'
   })
 }
 
 export function addEqu(data) {
   return request({
-    url: 'http://localhost:8080/equ/addVO',
+    url: 'http://localhost:8081/equ/addVO',
     method: 'post',
     data
   })
@@ -35,14 +35,14 @@ export function addEqu(data) {
  */
 export function getNowRoomUsers(roomId) {
   return request({
-    url: 'http://localhost:8080/equ/nowRU/' + roomId,
+    url: 'http://localhost:8081/equ/nowRU/' + roomId,
     method: 'get'
   })
 }
 
 export function modifyEqu(data) {
   return request({
-    url: 'http://localhost:8080/equ/modify',
+    url: 'http://localhost:8081/equ/modify',
     method: 'put',
     data
   })
@@ -50,28 +50,28 @@ export function modifyEqu(data) {
 
 export function getEquCate() {
   return request({
-    url: 'http://localhost:8080/equCate/all',
+    url: 'http://localhost:8081/equCate/all',
     method: 'get'
   })
 }
 
 export function getEquState() {
   return request({
-    url: 'http://localhost:8080/equState/all',
+    url: 'http://localhost:8081/equState/all',
     method: 'get'
   })
 }
 
 export function getEquUseCate() {
   return request({
-    url: 'http://localhost:8080/equUseCate/all',
+    url: 'http://localhost:8081/equUseCate/all',
     method: 'get'
   })
 }
 
 export function applyForUseEquipment(data) {
   return request({
-    url: 'http://localhost:8080/equ/apply',
+    url: 'http://localhost:8081/equ/apply',
     method: 'get',
     params: {
       userId: data.userId,
@@ -82,7 +82,7 @@ export function applyForUseEquipment(data) {
 
 export function applyInfoForUseEquipment(data) {
   return request({
-    url: 'http://localhost:8080/equ/applyInfo',
+    url: 'http://localhost:8081/equ/applyInfo',
     method: 'get',
     params: {
       userId: data.userId,
@@ -98,35 +98,35 @@ export function applyInfoForUseEquipment(data) {
 
 export function showMyApplyRecords() {
   return request({
-    url: 'http://localhost:8080/equApproval/applying',
+    url: 'http://localhost:8081/equApproval/applying',
     method: 'get'
   })
 }
 
 export function showMyApprovalRecords() {
   return request({
-    url: 'http://localhost:8080/equApproval/applying',
+    url: 'http://localhost:8081/equApproval/applying',
     method: 'get'
   })
 }
 
 export function cancelApplication(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/cancel/' + id,
+    url: 'http://localhost:8081/equApproval/cancel/' + id,
     method: 'get'
   })
 }
 
 export function showOneApproval(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/show/' + id,
+    url: 'http://localhost:8081/equApproval/show/' + id,
     method: 'get'
   })
 }
 
 export function passOneApproval(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/pass/' + id,
+    url: 'http://localhost:8081/equApproval/pass/' + id,
     method: 'post'
   })
 }
@@ -141,7 +141,7 @@ export function passOneApproval(id) {
  */
 export function startUseEquipment(id, itsTime, startTime, day) {
   return request({
-    url: 'http://localhost:8080/equApproval/use/' + id,
+    url: 'http://localhost:8081/equApproval/use/' + id,
     method: 'get',
     params: {
       itsTime: itsTime,
@@ -153,28 +153,28 @@ export function startUseEquipment(id, itsTime, startTime, day) {
 
 export function rejectOneApproval(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/reject/' + id,
+    url: 'http://localhost:8081/equApproval/reject/' + id,
     method: 'post'
   })
 }
 
 export function reApplyUseEquipment(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/reApply/' + id,
+    url: 'http://localhost:8081/equApproval/reApply/' + id,
     method: 'get'
   })
 }
 
 export function removeOneApproval(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/remove/' + id,
+    url: 'http://localhost:8081/equApproval/remove/' + id,
     method: 'put'
   })
 }
 
 export function showUsingEqu() {
   return request({
-    url: 'http://localhost:8080/equApproval/using',
+    url: 'http://localhost:8081/equApproval/using',
     method: 'get'
   })
 }
@@ -184,7 +184,7 @@ export function showUsingEqu() {
  */
 export function returnThisEquipment(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/return/' + id,
+    url: 'http://localhost:8081/equApproval/return/' + id,
     method: 'get'
   })
 }
@@ -194,7 +194,7 @@ export function returnThisEquipment(id) {
  */
 export function showReturnedEqu() {
   return request({
-    url: 'http://localhost:8080/equApproval/returned',
+    url: 'http://localhost:8081/equApproval/returned',
     method: 'get'
   })
 }
@@ -204,7 +204,7 @@ export function showReturnedEqu() {
  */
 export function showStoredEqu() {
   return request({
-    url: 'http://localhost:8080/equApproval/stored',
+    url: 'http://localhost:8081/equApproval/stored',
     method: 'get'
   })
 }
@@ -214,7 +214,7 @@ export function showStoredEqu() {
  */
 export function showRepairingEqu() {
   return request({
-    url: 'http://localhost:8080/equApproval/repairing',
+    url: 'http://localhost:8081/equApproval/repairing',
     method: 'get'
   })
 }
@@ -224,7 +224,7 @@ export function showRepairingEqu() {
  */
 export function showScrappedEqu() {
   return request({
-    url: 'http://localhost:8080/equApproval/scrapped',
+    url: 'http://localhost:8081/equApproval/scrapped',
     method: 'get'
   })
 }
@@ -234,7 +234,7 @@ export function showScrappedEqu() {
  */
 export function storeReturnedEqu(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/store/' + id,
+    url: 'http://localhost:8081/equApproval/store/' + id,
     method: 'put'
   })
 }
@@ -244,7 +244,7 @@ export function storeReturnedEqu(id) {
  */
 export function storePartReturnedEqu(id, num) {
   return request({
-    url: 'http://localhost:8080/equApproval/store',
+    url: 'http://localhost:8081/equApproval/store',
     method: 'put',
     params: {
       id: id,
@@ -258,7 +258,7 @@ export function storePartReturnedEqu(id, num) {
  */
 export function maintainReturnedEqu(data) {
   return request({
-    url: 'http://localhost:8080/equApproval/maintain',
+    url: 'http://localhost:8081/equApproval/maintain',
     method: 'post',
     data
   })
@@ -269,7 +269,7 @@ export function maintainReturnedEqu(data) {
  */
 export function maintainPartReturnedEqu(data) {
   return request({
-    url: 'http://localhost:8080/equApproval/maintain',
+    url: 'http://localhost:8081/equApproval/maintain',
     method: 'post',
     params: {}
   })
@@ -280,7 +280,7 @@ export function maintainPartReturnedEqu(data) {
  */
 export function scrapReturnedEqu(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/scrap/' + id,
+    url: 'http://localhost:8081/equApproval/scrap/' + id,
     method: 'put'
   })
 }
@@ -290,7 +290,7 @@ export function scrapReturnedEqu(id) {
  */
 export function scrapPartReturnedEqu(id, num) {
   return request({
-    url: 'http://localhost:8080/equApproval/scrap',
+    url: 'http://localhost:8081/equApproval/scrap',
     method: 'put',
     params: {
       id: id,
@@ -301,7 +301,7 @@ export function scrapPartReturnedEqu(id, num) {
 
 export function recordALog(id) {
   return request({
-    url: 'http://localhost:8080/equApproval/record/' + id,
+    url: 'http://localhost:8081/equApproval/record/' + id,
     method: 'post'
   })
 }

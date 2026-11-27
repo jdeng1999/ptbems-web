@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f9b8e"/>
+      <stop offset="1" stop-color="#4ed6b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#g)"/>
+  <circle cx="120" cy="80" r="130" fill="#fff" opacity="0.08"/>
+  <circle cx="710" cy="390" r="150" fill="#fff" opacity="0.06"/>
+  <path d="M250 300a150 150 0 1 1 300 0" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <line x1="400" y1="300" x2="480" y2="200" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="400" cy="300" r="16" fill="#fff"/>
+  <g fill="#fff">
+    <circle cx="250" cy="300" r="7"/>
+    <circle cx="400" cy="150" r="7"/>
+    <circle cx="550" cy="300" r="7"/>
+  </g>
+  <text x="400" y="380" text-anchor="middle" fill="#fff" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="bold">设备运行监控</text>
+</svg>

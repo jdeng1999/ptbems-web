@@ -183,7 +183,7 @@ export default {
       headers: {
         token: localStorage.getItem('user_token')
       },
-      avatarApi: 'http://localhost:8080/user/upload/avatar',
+      avatarApi: 'http://localhost:8081/user/upload/avatar',
       avatarUrl: '',
       // 当前页面所有用户的简略信息
       logTableData: null,

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e6fd9"/>
+      <stop offset="1" stop-color="#38b6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="440" fill="url(#g)"/>
+  <circle cx="680" cy="80" r="140" fill="#fff" opacity="0.08"/>
+  <circle cx="90" cy="400" r="120" fill="#fff" opacity="0.06"/>
+  <rect x="250" y="110" width="300" height="190" rx="14" fill="none" stroke="#fff" stroke-width="10"/>
+  <rect x="272" y="132" width="256" height="146" rx="6" fill="#fff" opacity="0.18"/>
+  <rect x="370" y="300" width="60" height="34" fill="#fff"/>
+  <rect x="310" y="334" width="180" height="14" rx="7" fill="#fff"/>
+  <text x="400" y="216" text-anchor="middle" fill="#fff" font-family="Microsoft YaHei, sans-serif" font-size="38" font-weight="bold">实践教学设备</text>
+</svg>

@@ -11,7 +11,7 @@ export function getList(params) {
 
 export function getUserList(data) {
   return request({
-    url: 'http://localhost:8080/user/vo',
+    url: 'http://localhost:8081/user/vo',
     method: 'get',
     params: {
       page: data.page,
@@ -22,7 +22,7 @@ export function getUserList(data) {
 
 export function fetchUserListByQuery(data) {
   return request({
-    url: 'http://localhost:8080/user/vo/query',
+    url: 'http://localhost:8081/user/vo/query',
     method: 'get',
     params: {
       page: data.page,
@@ -36,7 +36,7 @@ export function fetchUserListByQuery(data) {
 
 export function getEquList(data) {
   return request({
-    url: 'http://localhost:8080/equ/vo',
+    url: 'http://localhost:8081/equ/vo',
     method: 'get',
     params: {
       page: data.page,
@@ -47,7 +47,7 @@ export function getEquList(data) {
 
 export function fetchEquListByQuery(data) {
   return request({
-    url: 'http://localhost:8080/equ/vo/query',
+    url: 'http://localhost:8081/equ/vo/query',
     method: 'get',
     params: {
       page: data.page,
@@ -62,7 +62,7 @@ export function fetchEquListByQuery(data) {
 
 export function getLogList(data) {
   return request({
-    url: 'http://localhost:8080/log/page',
+    url: 'http://localhost:8081/log/page',
     method: 'get',
     params: {
       page: data.page,
@@ -73,28 +73,28 @@ export function getLogList(data) {
 
 export function getRoomInfo() {
   return request({
-    url: 'http://localhost:8080/room/all',
+    url: 'http://localhost:8081/room/all',
     method: 'get'
   })
 }
 
 export function getRoleInfo() {
   return request({
-    url: 'http://localhost:8080/role/all',
+    url: 'http://localhost:8081/role/all',
     method: 'get'
   })
 }
 
 export function getTheMapOfCate() {
   return request({
-    url: 'http://localhost:8080/equCate/map',
+    url: 'http://localhost:8081/equCate/map',
     method: 'get'
   })
 }
 
 export function getTheMapWithNameOfCate() {
   return request({
-    url: 'http://localhost:8080/equCate/mapWithName',
+    url: 'http://localhost:8081/equCate/mapWithName',
     method: 'get'
   })
 }

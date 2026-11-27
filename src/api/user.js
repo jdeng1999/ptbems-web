@@ -2,7 +2,7 @@ import request from '@/utils/request'
 
 export function login(data) {
   return request({
-    url: 'http://localhost:8080/login',
+    url: 'http://localhost:8081/login',
     // 设置成表单提交
     headers: {
       'Content-Type': 'application/x-www-form-urlencoded'
@@ -14,7 +14,7 @@ export function login(data) {
 
 export function registerUser(data) {
   return request({
-    url: 'http://localhost:8080/register',
+    url: 'http://localhost:8081/register',
     method: 'post',
     data
   })
@@ -22,14 +22,14 @@ export function registerUser(data) {
 
 // export function registerUser() {
 //   return request({
-//     url: 'http://localhost:8080/register',
+//     url: 'http://localhost:8081/register',
 //     method: 'post'
 //   })
 // }
 
 export function getInfo(token) {
   return request({
-    url: 'http://localhost:8080/getUserVOInfo',
+    url: 'http://localhost:8081/getUserVOInfo',
     method: 'get',
     token
   })
@@ -37,35 +37,35 @@ export function getInfo(token) {
 
 export function getUserById(id) {
   return request({
-    url: 'http://localhost:8080/user/' + id,
+    url: 'http://localhost:8081/user/' + id,
     method: 'get'
   })
 }
 
 export function getUserByLoginName(loginName) {
   return request({
-    url: 'http://localhost:8080/user/vo/name/' + loginName,
+    url: 'http://localhost:8081/user/vo/name/' + loginName,
     method: 'get'
   })
 }
 
 export function getAllUsers() {
   return request({
-    url: 'http://localhost:8080/user/all',
+    url: 'http://localhost:8081/user/all',
     method: 'get'
   })
 }
 
 export function deleteUser(id) {
   return request({
-    url: 'http://localhost:8080/user/' + id,
+    url: 'http://localhost:8081/user/' + id,
     method: 'delete'
   })
 }
 
 export function modifyProfile(data) {
   return request({
-    url: 'http://localhost:8080/user/modifyProfile',
+    url: 'http://localhost:8081/user/modifyProfile',
     method: 'put',
     data
   })
@@ -73,7 +73,7 @@ export function modifyProfile(data) {
 
 export function modifyUser(data) {
   return request({
-    url: 'http://localhost:8080/user/modify',
+    url: 'http://localhost:8081/user/modify',
     method: 'put',
     data
   })
@@ -84,7 +84,7 @@ export function modifyUser(data) {
  */
 export function changePwd(data) {
   return request({
-    url: 'http://localhost:8080/user/changePwd',
+    url: 'http://localhost:8081/user/changePwd',
     method: 'get',
     params: {
       oldPwd: data.oldPwd,
@@ -97,7 +97,7 @@ export function changePwd(data) {
 // 用户：1，roleList：1-2-3
 export function modifyUserRole(data) {
   return request({
-    url: 'http://localhost:8080/userRole/modify',
+    url: 'http://localhost:8081/userRole/modify',
     method: 'put',
     data
   })
@@ -105,7 +105,7 @@ export function modifyUserRole(data) {
 
 export function addUser(data) {
   return request({
-    url: 'http://localhost:8080/user/add',
+    url: 'http://localhost:8081/user/add',
     method: 'post',
     data
   })
@@ -113,7 +113,7 @@ export function addUser(data) {
 
 export function logout() {
   return request({
-    url: 'http://localhost:8080/logout',
+    url: 'http://localhost:8081/logout',
     method: 'post'
   })
 }
